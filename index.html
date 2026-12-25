@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08080d">
+  <title>DESI LEAKS - Download APK</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(
+        circle at 50% 0%,
+        #35105d 0%,
+        #100b18 35%,
+        #060609 75%
+      );
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* PAGE */
+    .page {
+      width: 100%;
+      max-width: 500px;
+      margin: auto;
+      padding: 25px 15px 20px;
+    }
+
+    /* TOP BADGE */
+    .top-badge {
+      width: fit-content;
+      margin: 0 auto 15px;
+      padding: 7px 13px;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #ffc928;
+      font-size: 10px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    /* MAIN CARD */
+    .download-card {
+      padding: 18px;
+      border-radius: 24px;
+      text-align: center;
+      background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.09),
+        rgba(255, 255, 255, 0.025)
+      );
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.55);
+    }
+
+    /* POSTER */
+    .poster-wrapper {
+      width: 100%;
+      max-width: 280px;
+      margin: 0 auto 14px;
+    }
+
+    .poster {
+      display: block;
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 17px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    /* DOWNLOAD BUTTON */
+    .download-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 18px;
+      margin: 0 auto 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: white;
+      font-size: 15px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      background: linear-gradient(135deg, #7b2cff, #d20cff, #ff2877);
+      box-shadow: 0 10px 30px rgba(197, 25, 255, 0.35);
+      transition: 0.2s ease;
+    }
+
+    .download-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 40px rgba(197, 25, 255, 0.5);
+    }
+
+    .download-button:active {
+      transform: scale(0.98);
+    }
+
+    .download-icon {
+      font-size: 22px;
+    }
+
+    .download-button small {
+      display: block;
+      margin-top: 2px;
+      font-size: 9px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* TITLE */
+    h1 {
+      font-size: 34px;
+      line-height: 1.05;
+      font-weight: 900;
+      background: linear-gradient(90deg, #ffffff, #dca7ff, #ff72bd);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* SUBTITLE */
+    h2 {
+      margin-top: 9px;
+      font-size: 16px;
+      color: #eee6f5;
+    }
+
+    /* DESCRIPTION */
+    .description {
+      max-width: 390px;
+      margin: 12px auto 18px;
+      color: #a8a1b0;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    /* FEATURES */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      margin: 15px 0;
+    }
+
+    .feature {
+      padding: 11px 4px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .feature span {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 18px;
+    }
+
+    .feature p {
+      color: #aaa4b2;
+      font-size: 9px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    /* VERSION */
+    .version-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      margin: 12px 0;
+      border-radius: 11px;
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    .version-box span {
+      color: #85808c;
+      font-size: 11px;
+    }
+
+    .version-box strong {
+      color: white;
+      font-size: 11px;
+    }
+
+    /* TELEGRAM */
+    .telegram-button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px;
+      border-radius: 13px;
+      text-decoration: none;
+      color: white;
+      font-size: 12px;
+      font-weight: bold;
+      background: rgba(30, 150, 255, 0.12);
+      border: 1px solid rgba(30, 150, 255, 0.3);
+      transition: 0.2s;
+    }
+
+    .telegram-button:hover {
+      background: rgba(30, 150, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    /* TRUST */
+    .trust {
+      margin-top: 16px;
+      color: #77727f;
+      font-size: 10px;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 18px 0;
+      text-align: center;
+      color: #69636f;
+      font-size: 10px;
+    }
+
+    /* MOBILE */
+    @media (max-width: 380px) {
+      .page {
+        padding: 18px 10px;
+      }
+
+      .download-card {
+        padding: 14px;
+      }
+
+      .poster-wrapper {
+        max-width: 240px;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="top-badge">
+      🔥 LATEST VERSION AVAILABLE
+    </div>
+
+    <section class="download-card">
+      <!-- FULL POSTER -->
+      <div class="poster-wrapper">
+        <img
+          src="https://mahushow.videoxyzhub.in/poster.jpg"
+          alt="Watch All Videos"
+          class="poster"
+        >
+      </div>
+
+      <!-- DOWNLOAD BUTTON -->
+      <a
+        id="downloadButton"
+        class="download-button"
+        href="https://www.dreamstime.com/photos-images/image.html"
+      >
+        <span class="download-icon">⬇️</span>
+        <span>
+          DOWNLOAD APK
+          <small>Latest Version</small>
+        </span>
+      </a>
+
+      <h1 id="appName">
+        Watch All Videos
+      </h1>
+      <h2>
+        Watch Everything in One Place
+      </h2>
+      <p id="appDescription" class="description">
+        Download the latest APK and enjoy watching
+        all available videos from your Android device.
+      </p>
+
+      <div class="features">
+        <div class="feature">
+          <span>▶️</span>
+          <p>Watch Videos</p>
+        </div>
+        <div class="feature">
+          <span>⚡</span>
+          <p>Fast Access</p>
+        </div>
+        <div class="feature">
+          <span>📱</span>
+          <p>Android App</p>
+        </div>
+      </div>
+
+      <div class="version-box">
+        <span>Current Version</span>
+        <strong id="appVersion">
+          Latest Version
+        </strong>
+      </div>
+
+      <a
+        id="telegramButton"
+        class="telegram-button"
+        href="https://t.me/+tpadHKk3aXs2NGY1"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        ✈️ JOIN TELEGRAM
+      </a>
+
+      <div class="trust">
+        🔒 Fast &amp; Easy Download
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span>
+      <span id="footerName">Watch All Videos</span>
+    </footer>
+  </main>
+
+  <script>
+    const APP_CONFIG = {
+      appName: "DESI LEAKS",
+      description: "PAY ONE RUPPES WATCH ALL VIDEOS.",
+      version: "Latest Version",
+      apkUrl: "https://www.dreamstime.com/photos-images/image.html",
+      telegramUrl: "https://t.me/+tpadHKk3aXs2NGY1"
+    };
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    if (typeof APP_CONFIG !== "undefined") {
+      if (APP_CONFIG.appName) {
+        document.getElementById("appName").textContent = APP_CONFIG.appName;
+        document.getElementById("footerName").textContent = APP_CONFIG.appName;
+        document.title = APP_CONFIG.appName + " - Download APK";
+      }
+      if (APP_CONFIG.description) {
+        document.getElementById("appDescription").textContent = APP_CONFIG.description;
+      }
+      if (APP_CONFIG.version) {
+        document.getElementById("appVersion").textContent = APP_CONFIG.version;
+      }
+      if (APP_CONFIG.apkUrl) {
+        document.getElementById("downloadButton").href = APP_CONFIG.apkUrl;
+      }
+      if (APP_CONFIG.telegramUrl) {
+        document.getElementById("telegramButton").href = APP_CONFIG.telegramUrl;
+      } else {
+        document.getElementById("telegramButton").style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
